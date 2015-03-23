@@ -1,2 +1,3 @@
+- <a href="http://wada.fm/ep003/" target="blank">3. 最近の「Podcastのつくり方」配信編</a>
 - <a href="http://weblog.bulknews.net/post/106673010094/podcasting-setup-2015-january" target="blank">Tatsuhiko Miyagawa's blog - Podcasting Setup 2015 January</a>
 - <a href="http://www.example.com">参考リンク的なものをどんどんのせていきましょう</a>
