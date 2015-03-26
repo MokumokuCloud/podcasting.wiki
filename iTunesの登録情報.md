@@ -1,5 +1,7 @@
 ## Feedburnerで吐き出されるXML
 
+- https://feedburner.google.com/fb/a/livexml?id=osdfou19ko6ns7urs1dp1v5bc0)
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?> 
 <?xml-stylesheet type="text/xsl" media="screen" href="/~d/styles/rss2enclosuresfull.xsl"?> 
